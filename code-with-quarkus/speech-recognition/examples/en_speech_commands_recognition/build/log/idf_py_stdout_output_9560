@@ -1,0 +1,108 @@
+Command: C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\frameworks\esp-idf-v5.5.1\tools/idf_monitor.py -p COM3 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32p4 --revision 1 --decode-panic backtrace C:\Users\Balsa\Desktop\edge-coffee-machine\qmlproject\speech-recognition\examples\en_speech_commands_recognition\build\speech_commands_recognition.elf C:\Users\Balsa\Desktop\edge-coffee-machine\qmlproject\speech-recognition\examples\en_speech_commands_recognition\build\bootloader\bootloader.elf --force-color -m 'C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\frameworks\esp-idf-v5.5.1\tools\idf.py'
+[0;32mI (174) esp_image: segment 1: paddr=000ba108 vaddr=30100000 sizeESP-ROM:esp32p4-eco2-20240710[0m
+Build:Jul 10 2024
+rst:0x17 (CHIP_USB_UART_RESET),boot:0xc (SPI_FAST_FLASH_BOOT)
+Core0 Saved PC:0x4000b43a
+Core1 Saved PC:0x4fc012ca
+SPI mode:DIO, clock div:1
+load:0x4ff33ce0,len:0x17a4
+load:0x4ff29ed0,len:0xfc0
+load:0x4ff2cbd0,len:0x345c
+entry 0x4ff29eda
+[0;32mI (27) boot: ESP-IDF v5.5.1 2nd stage bootloader[0m
+[0;32mI (28) boot: compile time Dec  6 2025 19:14:26[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v1.3[0m
+[0;32mI (31) boot: efuse block revision: v0.3[0m
+[0;32mI (34) qio_mode: Enabling default flash chip QIO[0m
+[0;32mI (39) boot.esp32p4: SPI Speed      : 80MHz[0m
+[0;32mI (42) boot.esp32p4: SPI Mode       : QIO[0m
+[0;32mI (46) boot.esp32p4: SPI Flash Size : 16MB[0m
+[0;32mI (50) boot: Enabling RNG early entropy source...[0m
+[0;32mI (55) boot: Partition Table:[0m
+[0;32mI (57) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (63) boot:  0 factory          factory app      00 00 00010000 00200000[0m
+[0;32mI (70) boot:  1 model            Unknown data     01 82 00210000 0050c000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (80) esp_image: segment 0: paddr=00010020 vaddr=400a0020 size=aa0e0h (696544) map[0m
+[0;32mI (174) esp_image: segment 1: paddr=000ba108 vaddr=30100000 size=00068h (   104) load[0m
+[0;32mI (176) esp_image: segment 2: paddr=000ba178 vaddr=4ff00000 size=05ea0h ( 24224) load[0m
+[0;32mI (182) esp_image: segment 3: paddr=000c0020 vaddr=40000020 size=986bch (624316) map[0m
+[0;32mI (263) esp_image: segment 4: paddr=001586e4 vaddr=4ff05ea0 size=0dd68h ( 56680) load[0m
+[0;32mI (273) esp_image: segment 5: paddr=00166454 vaddr=4ff13c80 size=05dbch ( 23996) load[0m
+[0;32mI (283) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (283) boot: Disabling RNG early entropy source...[0m
+[0;32mI (296) hex_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (296) hex_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (296) hex_psram: DriveStr.    : 0x00 (25 Ohm)[0m
+[0;32mI (297) hex_psram: dev id       : 0x03 (generation 4)[0m
+[0;32mI (301) hex_psram: density      : 0x07 (256 Mbit)[0m
+[0;32mI (306) hex_psram: good-die     : 0x06 (Pass)[0m
+[0;32mI (310) hex_psram: SRF          : 0x02 (Slow Refresh)[0m
+[0;32mI (315) hex_psram: BurstType    : 0x00 ( Wrap)[0m
+[0;32mI (319) hex_psram: BurstLen     : 0x03 (2048 Byte)[0m
+[0;32mI (323) hex_psram: BitMode      : 0x01 (X16 Mode)[0m
+[0;32mI (328) hex_psram: Readlatency  : 0x04 (14 cycles@Fixed)[0m
+[0;32mI (333) hex_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (337) MSPI DQS: tuning success, best phase id is 0[0m
+[0;32mI (515) MSPI DQS: tuning success, best delayline id is 17[0m
+[0;32mI (516) esp_psram: Found 32MB PSRAM device[0m
+[0;32mI (516) esp_psram: Speed: 200MHz[0m
+[0;32mI (517) hex_psram: psram CS IO is dedicated[0m
+[0;32mI (520) cpu_start: Multicore app[0m
+[0;32mI (1035) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (1044) cpu_start: Pro cpu start user code[0m
+[0;32mI (1045) cpu_start: cpu freq: 360000000 Hz[0m
+[0;32mI (1045) app_init: Application information:[0m
+[0;32mI (1045) app_init: Project name:     speech_commands_recognition[0m
+[0;32mI (1051) app_init: App version:      d26f930[0m
+[0;32mI (1055) app_init: Compile time:     Dec  6 2025 19:14:13[0m
+[0;32mI (1060) app_init: ELF file SHA256:  2262963d4...[0m
+[0;32mI (1064) app_init: ESP-IDF:          v5.5.1[0m
+[0;32mI (1068) efuse_init: Min chip rev:     v0.1[0m
+[0;32mI (1072) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (1076) efuse_init: Chip rev:         v1.3[0m
+[0;32mI (1080) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (1086) heap_init: At 4FF1B350 len 0001FC70 (127 KiB): RAM[0m
+[0;32mI (1092) heap_init: At 4FF3AFC0 len 00004BF0 (18 KiB): RAM[0m
+[0;32mI (1097) heap_init: At 4FF40000 len 00040000 (256 KiB): RAM[0m
+[0;32mI (1102) heap_init: At 50108080 len 00007F80 (31 KiB): RTCRAM[0m
+[0;32mI (1107) heap_init: At 30100068 len 00001F98 (7 KiB): TCM[0m
+[0;32mI (1113) esp_psram: Adding pool of 32768K of PSRAM memory to heap allocator[0m
+[0;32mI (1120) spi_flash: detected chip: gd[0m
+[0;32mI (1123) spi_flash: flash io: qio[0m
+[0;33mW (1126) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (1136) main_task: Started on CPU0[0m
+[0;32mI (1146) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1146) main_task: Calling app_main()[0m
+[0;32mI (1146) MODEL_LOADER: The storage free size is 64192 KB[0m
+[0;32mI (1156) MODEL_LOADER: The partition size is 5168 KB[0m
+[0;32mI (1156) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (1166) ES8311: Work in Slave mode[0m
+[0;32mI (1166) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3[0m
+[0;32mI (1176) I2S_IF: STD Mode 1 bits:16/16 channel:2 sample_rate:16000 mask:3[0m
+[0;32mI (1176) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3[0m
+[0;32mI (1186) I2S_IF: STD Mode 0 bits:16/16 channel:2 sample_rate:16000 mask:3[0m
+[0;32mI (1196) Adev_Codec: Open codec device OK[0m
+[0;32mI (1196) AFE_CONFIG: Set VAD Model: vadnet1_medium[0m
+[0;32mI (1196) AFE_CONFIG: Set WakeNet Model: wn9_hiesp[0m
+MC Quantized vadnet1:vadnet1_mediumv1_Speech_1_0.5_0.1, min speech:128 ms, min noise:992 ms, mode:0, threshold:0.500, channel:1, tigger:v1 (Nov 11 2025 10:37:40)
+MC Quantized wakenet9: wakeNet9_v1h24_Hi,ESP_3_0.63_0.635, tigger:v4, mode:0, p:0, (Nov 11 2025 10:37:38)
+[0;32mI (1286) AFE: AFE Version: (1MIC_V250121)[0m
+[0;32mI (1286) AFE: Input PCM Config: total 2 channels(1 microphone, 1 playback), sample rate:16000[0m
+[0;32mI (1296) AFE: AFE Pipeline: [input] -> |AEC(SR_LOW_COST)| -> |VAD(vadnet1_medium)| -> |WakeNet(wn9_hiesp,)| -> [output][0m
+multinet:mn7_en
+[0;32mI (1316) main_task: Returned from app_main()[0m
+Build fst from commands.
+Quantized MultiNet7:rnnt_ctc_2.0, name:mn7_en, (Nov 11 2025 10:37:38)
+Quantized MultiNet7 search method: 2, time out:6.0 s
+1 active speech commands:
+Command 1: BRo DRglK
+------------detect start------------
+WAKEWORD DETECTED
+timeout, string:
+
+-----------awaits to be waken up-----------
+WAKEWORD DETECTED
+TOP 1, command_id: 1, phrase_id: 1, string:  BRo DRglK, prob: 0.146583
+-----------listening-----------
